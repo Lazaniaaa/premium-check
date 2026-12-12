@@ -1,0 +1,589 @@
+{
+  "schema": 2,
+  "methodVersion": 2,
+  "takenAt": "2026-12-12T15:01:16.133Z",
+  "takenBy": "github-actions",
+  "params": {
+    "usd": 1000,
+    "months": 12
+  },
+  "btc": {
+    "reference": {
+      "price": 47989,
+      "source": "SoDEX BTC-USD index price",
+      "sosoPrice": 47996.2,
+      "deviationBps": 1.5003438287930493
+    },
+    "cheapest": {
+      "id": "etf-MSBT",
+      "name": "MSBT — Morgan Stanley Bitcoin Trust",
+      "cost": 0.0014
+    },
+    "perpAnnualFunding": 0.005378385176856001,
+    "routes": [
+      {
+        "id": "etf-MSBT",
+        "name": "MSBT — Morgan Stanley Bitcoin Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0021400719239429433,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0014,
+        "cost": 0.0014,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-BTC",
+        "name": "BTC — Grayscale Bitcoin Mini Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.00018010387612754641,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0015,
+        "cost": 0.0015,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-EZBC",
+        "name": "EZBC — Franklin Templeton Digital Holdings Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0016567955885589125,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0019,
+        "cost": 0.0019,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "sodex-spot",
+        "name": "SoDEX spot vBTC/vUSDC",
+        "tradingCost": 0.0019777260878041103,
+        "premiumNow": -0.0000625143261997474,
+        "annualCarry": 0,
+        "cost": 0.0019777260878041103,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-BITB",
+        "name": "BITB — Bitwise Bitcoin ETF",
+        "tradingCost": 0,
+        "premiumNow": -0.0006667636941840582,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.002,
+        "cost": 0.002,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-ARKB",
+        "name": "ARKB — ARK 21Shares Bitcoin ETF",
+        "tradingCost": 0,
+        "premiumNow": -0.0013093871535054813,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0021,
+        "cost": 0.0021,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-IBIT",
+        "name": "IBIT — iShares Bitcoin Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.001785239487978152,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-HODL",
+        "name": "HODL — VanEck Bitcoin ETF",
+        "tradingCost": 0,
+        "premiumNow": -0.0015702645876819465,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "sodex-perp",
+        "name": "SoDEX perp BTC-USD (1x long)",
+        "tradingCost": 0.000820505912560221,
+        "premiumNow": -0.0002188001416991714,
+        "annualCarry": 0.005378385176856001,
+        "cost": 0.006198891089416222,
+        "ranked": true,
+        "flags": [
+          "funding_varies"
+        ]
+      },
+      {
+        "id": "etf-GBTC",
+        "name": "GBTC — Grayscale Bitcoin Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0009549284920505885,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.015,
+        "cost": 0.015,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-BTCO",
+        "name": "BTCO — Invesco Galaxy Bitcoin ETF",
+        "tradingCost": 0,
+        "premiumNow": 0.00029470862176106394,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-BTCW",
+        "name": "BTCW — WisdomTree Bitcoin Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0008210288257415321,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-BRRR",
+        "name": "BRRR — Valkyrie Bitcoin Fund",
+        "tradingCost": 0,
+        "premiumNow": -0.0006562080332073172,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-FBTC",
+        "name": "FBTC — Fidelity Wise Origin Bitcoin Fund",
+        "tradingCost": 0,
+        "premiumNow": -0.0013489945870891473,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": null,
+        "cost": null,
+        "ranked": false,
+        "flags": [
+          "fee_unverified"
+        ]
+      }
+    ],
+    "companies": [
+      {
+        "ticker": "MSTR",
+        "kind": "treasury",
+        "btcHolding": 853000,
+        "holdingsAsOf": "2026-12-07",
+        "price": 62.71,
+        "priceSource": "sodex_24_7",
+        "mnavEquity": 0.6287819795895488,
+        "mnavWithDebt": 0.7343844089465892
+      },
+      {
+        "ticker": "ASST",
+        "kind": "treasury",
+        "btcHolding": 43542,
+        "holdingsAsOf": "2026-12-07",
+        "price": 8.58,
+        "priceSource": "exchange",
+        "mnavEquity": 0.49139846058091263,
+        "mnavWithDebt": 0.42337047284251106
+      },
+      {
+        "ticker": "MARA",
+        "kind": "miner",
+        "btcHolding": 35303,
+        "holdingsAsOf": "2026-03-31",
+        "price": 4.64,
+        "priceSource": "exchange",
+        "mnavEquity": 1.0610392804712672,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "BLSH",
+        "kind": "operating",
+        "btcHolding": 24000,
+        "holdingsAsOf": "2025-08-13",
+        "price": 21.15,
+        "priceSource": "exchange",
+        "mnavEquity": null,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "SPCX",
+        "kind": "operating",
+        "btcHolding": 18712,
+        "holdingsAsOf": "2025-12-31",
+        "price": 145.43,
+        "priceSource": "sodex_24_7",
+        "mnavEquity": null,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "GLXY",
+        "kind": "operating",
+        "btcHolding": 18380,
+        "holdingsAsOf": "2026-03-31",
+        "price": 9.15,
+        "priceSource": "exchange",
+        "mnavEquity": null,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "COIN",
+        "kind": "operating",
+        "btcHolding": 17864,
+        "holdingsAsOf": "2026-07-30",
+        "price": 100.16,
+        "priceSource": "sodex_24_7",
+        "mnavEquity": null,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "HUT",
+        "kind": "miner",
+        "btcHolding": 16332,
+        "holdingsAsOf": "2026-03-31",
+        "price": 55.92,
+        "priceSource": "exchange",
+        "mnavEquity": 8.564524100696662,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "RIOT",
+        "kind": "miner",
+        "btcHolding": 15679,
+        "holdingsAsOf": "2026-03-31",
+        "price": 16.47,
+        "priceSource": "exchange",
+        "mnavEquity": 8.212545859006948,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "CLSK",
+        "kind": "miner",
+        "btcHolding": 11920,
+        "holdingsAsOf": "2026-03-31",
+        "price": 4.585,
+        "priceSource": "exchange",
+        "mnavEquity": 2.0880714638481193,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "TSLA",
+        "kind": "operating",
+        "btcHolding": 11509,
+        "holdingsAsOf": "2025-03-31",
+        "price": 352.5,
+        "priceSource": "sodex_24_7",
+        "mnavEquity": null,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "XYZ",
+        "kind": "operating",
+        "btcHolding": 9117,
+        "holdingsAsOf": "2026-06-30",
+        "price": 74.63,
+        "priceSource": "exchange",
+        "mnavEquity": null,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "ABTC",
+        "kind": "miner",
+        "btcHolding": 8427,
+        "holdingsAsOf": "2026-09-30",
+        "price": 4.33,
+        "priceSource": "exchange",
+        "mnavEquity": 0.28706416003234275,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "NXTT",
+        "kind": "treasury",
+        "btcHolding": 5333,
+        "holdingsAsOf": "2026-11-21",
+        "price": 5.7,
+        "priceSource": "exchange",
+        "mnavEquity": 0.35975167710729633,
+        "mnavWithDebt": -0.2594245320853089
+      },
+      {
+        "ticker": "NAKA",
+        "kind": "treasury",
+        "btcHolding": 4467,
+        "holdingsAsOf": "2026-06-30",
+        "price": 2.77,
+        "priceSource": "exchange",
+        "mnavEquity": 0.23706896438560096,
+        "mnavWithDebt": 0.9164276953103522
+      },
+      {
+        "ticker": "DDC",
+        "kind": "treasury",
+        "btcHolding": 2899,
+        "holdingsAsOf": "2026-06-17",
+        "price": 1.25,
+        "priceSource": "exchange",
+        "mnavEquity": 0.07665786005590522,
+        "mnavWithDebt": 0.6250377416677018
+      },
+      {
+        "ticker": "CAN",
+        "kind": "miner",
+        "btcHolding": 1915,
+        "holdingsAsOf": "2026-06-30",
+        "price": 1.205,
+        "priceSource": "exchange",
+        "mnavEquity": 0.3801127650173531,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "FUFU",
+        "kind": "miner",
+        "btcHolding": 1812,
+        "holdingsAsOf": "2026-05-14",
+        "price": 0.7761,
+        "priceSource": "exchange",
+        "mnavEquity": 0.2828986891104598,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "CIFR",
+        "kind": "miner",
+        "btcHolding": 1500,
+        "holdingsAsOf": "2025-09-30",
+        "price": 6.62,
+        "priceSource": "exchange",
+        "mnavEquity": 41.96985487035223,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "EMPD",
+        "kind": "treasury",
+        "btcHolding": 1067,
+        "holdingsAsOf": "2026-11-06",
+        "price": 2.15,
+        "priceSource": "exchange",
+        "mnavEquity": 1.113241389686636,
+        "mnavWithDebt": 2.128186375810155
+      },
+      {
+        "ticker": "CANG",
+        "kind": "miner",
+        "btcHolding": 1026,
+        "holdingsAsOf": "2026-03-31",
+        "price": 1.1,
+        "priceSource": "exchange",
+        "mnavEquity": 0.878494119246057,
+        "mnavWithDebt": null
+      },
+      {
+        "ticker": "NA",
+        "kind": "treasury",
+        "btcHolding": 1000,
+        "holdingsAsOf": "2025-06-26",
+        "price": 1.16,
+        "priceSource": "exchange",
+        "mnavEquity": 0.4920296309570943,
+        "mnavWithDebt": 2.731372230302778
+      }
+    ],
+    "errors": []
+  },
+  "eth": {
+    "reference": {
+      "price": 1470.5,
+      "source": "SoDEX ETH-USD index price",
+      "sosoPrice": 1470.82,
+      "deviationBps": 2.176130567834722
+    },
+    "cheapest": {
+      "id": "sodex-spot",
+      "name": "SoDEX spot vETH/vUSDC",
+      "cost": 0.0017338167843463648
+    },
+    "perpAnnualFunding": 0.045403000944503995,
+    "routes": [
+      {
+        "id": "sodex-spot",
+        "name": "SoDEX spot vETH/vUSDC",
+        "tradingCost": 0.0017338167843463648,
+        "premiumNow": -0.00027201632097928474,
+        "annualCarry": 0,
+        "cost": 0.0017338167843463648,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-ETHW",
+        "name": "ETHW — Bitwise Ethereum ETF",
+        "tradingCost": 0,
+        "premiumNow": -0.0042428204336607545,
+        "premiumAsOf": "2026-12-10",
+        "annualCarry": 0.002,
+        "cost": 0.002,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-ETHA",
+        "name": "ETHA — iShares Ethereum Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0019497196724352905,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "etf-FETH",
+        "name": "FETH — Fidelity Ethereum Fund",
+        "tradingCost": 0,
+        "premiumNow": -0.0012538341607429837,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": true,
+        "flags": []
+      },
+      {
+        "id": "sodex-perp",
+        "name": "SoDEX perp ETH-USD (1x long)",
+        "tradingCost": 0.0008676621880843172,
+        "premiumNow": -0.0005100306018360756,
+        "annualCarry": 0.045403000944503995,
+        "cost": 0.04627066313258831,
+        "ranked": true,
+        "flags": [
+          "funding_varies"
+        ]
+      },
+      {
+        "id": "etf-MSSE",
+        "name": "MSSE — Morgan Stanley Ethereum Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.004516408181507114,
+        "premiumAsOf": "2026-12-10",
+        "annualCarry": 0.0014,
+        "cost": 0.0014,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-ETH",
+        "name": "ETH — Grayscale Ethereum Mini Trust",
+        "tradingCost": 0,
+        "premiumNow": 0.0007670635802514703,
+        "premiumAsOf": "2026-12-10",
+        "annualCarry": 0.0015,
+        "cost": 0.0015,
+        "ranked": false,
+        "flags": [
+          "staking_unmodeled"
+        ]
+      },
+      {
+        "id": "etf-EZET",
+        "name": "EZET — Franklin Ethereum Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0014541840172040965,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0019,
+        "cost": 0.0019,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-ETHV",
+        "name": "ETHV — VanEck Ethereum Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0008301015886230667,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.002,
+        "cost": 0.002,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-TETH",
+        "name": "TETH — 21Shares Ethereum ETF",
+        "tradingCost": 0,
+        "premiumNow": -0.0010798910704056253,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.0021,
+        "cost": 0.0021,
+        "ranked": false,
+        "flags": [
+          "staking_unmodeled"
+        ]
+      },
+      {
+        "id": "etf-QETH",
+        "name": "QETH — Invesco Galaxy Ethereum ETF",
+        "tradingCost": 0,
+        "premiumNow": 0.0009289721539496032,
+        "premiumAsOf": "2026-12-10",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": false,
+        "flags": [
+          "thin_trading"
+        ]
+      },
+      {
+        "id": "etf-ETHB",
+        "name": "ETHB — iShares Staked Ethereum Trust ETF",
+        "tradingCost": 0,
+        "premiumNow": -0.005083915350422741,
+        "premiumAsOf": "2026-12-10",
+        "annualCarry": 0.0025,
+        "cost": 0.0025,
+        "ranked": false,
+        "flags": [
+          "staking_unmodeled"
+        ]
+      },
+      {
+        "id": "etf-ETHE",
+        "name": "ETHE — Grayscale Ethereum Trust",
+        "tradingCost": 0,
+        "premiumNow": -0.0000435900788979815,
+        "premiumAsOf": "2026-12-11",
+        "annualCarry": 0.025,
+        "cost": 0.025,
+        "ranked": false,
+        "flags": [
+          "staking_unmodeled"
+        ]
+      }
+    ],
+    "companies": [],
+    "errors": []
+  },
+  "errors": []
+}
