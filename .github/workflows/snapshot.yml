@@ -4,8 +4,7 @@ name: Daily snapshot
 # the AI-written note with its facts in data/reports/YYYY-MM-DD.json.
 # The commit history of data/ is the public, tamper-evident journal.
 on:
-  schedule:
-    - cron: "30 0 * * *" # 00:30 UTC
+  # the daily schedule is off since 2026-12-17: the live site it read from was removed from Vercel
   workflow_dispatch:
 
 permissions:
